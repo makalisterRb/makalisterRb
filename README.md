@@ -57,4 +57,4 @@ GitHub contribution window: **2025-12-07 → 2026-12-10**. Refreshed weekly.
 **Recently updated, merged PRs:** [gortizldev/BaqFusion#19](https://github.com/gortizldev/BaqFusion/pull/19) · [gortizldev/BaqFusion#16](https://github.com/gortizldev/BaqFusion/pull/16) · [gortizldev/BaqFusion#14](https://github.com/gortizldev/BaqFusion/pull/14)
 <!-- activity:end -->
 
-[Browse my repositories](https://github.com/makalisterRb?tab=repositories) · [Public pull requests](https://github.com/pulls?q=is%3Apr+author%3AmakalisterRb+is%3Apublic) · [BAQ Fusion development branch](https://github.com/gortizldev/BaqFusion/tree/develop)
+[Browse my repositories](https://github.com/makalisterRb?tab=repositories) · [Public pull requests](https://github.com/search?q=author%3AmakalisterRb+is%3Apr+is%3Apublic&type=pullrequests) · [BAQ Fusion development branch](https://github.com/gortizldev/BaqFusion/tree/develop)

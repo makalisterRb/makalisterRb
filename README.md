@@ -19,12 +19,12 @@ My early web projects taught me layout and navigation. Working on a shared codeb
 
 BAQ Fusion explores prevention planning for floods, landslides and vegetation fires using **synthetic data**. Its [proposed architecture](https://github.com/gortizldev/BaqFusion/blob/develop/docs/ARCHITECTURE.md) connects a React client to a FastAPI layer and a Python risk engine. The public view aggregates results by zone; the operational interface can inspect individual properties.
 
-| My contribution | Design decision | Merged work |
-| :--- | :--- | :--- |
-| Responsive interface | Give the dashboard and its modules a shared navigation shell. | [UI foundation #4](https://github.com/gortizldev/BaqFusion/pull/4) |
-| Interactive map | Cluster properties in 2D, show risk as columns in 3D, and keep a vector fallback for devices without WebGL. | [Map explorer #13](https://github.com/gortizldev/BaqFusion/pull/13) |
-| Territorial dashboard & property detail | Connect the zone overview to inspection priorities and an explanation of each property's assessment. | [Dashboard #14](https://github.com/gortizldev/BaqFusion/pull/14) · [Property view #16](https://github.com/gortizldev/BaqFusion/pull/16) |
-| Prevention planner | Connect planning decisions to budget optimization and simulation in the frontend. | [Planner #19](https://github.com/gortizldev/BaqFusion/pull/19) |
+**My contributions**
+
+- [Interactive map · #13](https://github.com/gortizldev/BaqFusion/pull/13) — I clustered properties in 2D, represented risk with 3D columns and added a vector fallback for devices without WebGL.
+- [Dashboard · #14](https://github.com/gortizldev/BaqFusion/pull/14) and [property view · #16](https://github.com/gortizldev/BaqFusion/pull/16) — I connected a zone-level overview to inspection priorities and an explanation of each property's assessment.
+- [Prevention planner · #19](https://github.com/gortizldev/BaqFusion/pull/19) — I connected planning decisions to budget optimization and simulation in the frontend.
+- [UI foundation · #4](https://github.com/gortizldev/BaqFusion/pull/4) — I built the responsive navigation shell shared by the dashboard and its modules.
 
 ### Earlier work · web fundamentals
 
@@ -46,11 +46,9 @@ BAQ Fusion explores prevention planning for floods, landslides and vegetation fi
 ## Public GitHub activity
 
 <!-- activity:start -->
-GitHub contribution window: **2025-12-07 → 2026-12-10**. Refreshed weekly.
+GitHub contribution window: **2025-12-07 → 2026-12-09**. Refreshed weekly.
 
-| Profile contributions | Commit contributions | Pull requests opened |
-| ---: | ---: | ---: |
-| 183 | 168 | 5 |
+**183** profile contributions · **168** commit contributions · **5** pull requests opened
 
 ![Weekly contribution totals over the last twelve weeks, including the current week.](assets/activity.svg)
 

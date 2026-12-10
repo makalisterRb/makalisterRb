@@ -91,9 +91,7 @@ def main():
     ) or "None in the public search results."
     report = f"""GitHub contribution window: **{first} → {last}**. Refreshed weekly.
 
-| Profile contributions | Commit contributions | Pull requests opened |
-| ---: | ---: | ---: |
-| {calendar['totalContributions']:,} | {collection['totalCommitContributions']:,} | {collection['totalPullRequestContributions']:,} |
+**{calendar['totalContributions']:,}** profile contributions · **{collection['totalCommitContributions']:,}** commit contributions · **{collection['totalPullRequestContributions']:,}** pull requests opened
 
 ![Weekly contribution totals over the last twelve weeks, including the current week.](assets/activity.svg)
 

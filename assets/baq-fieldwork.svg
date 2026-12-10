@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="156" viewBox="0 0 840 156" role="img" aria-labelledby="title desc">
+  <title id="title">BAQ Fusion — From zones to properties</title>
+  <desc id="desc">Concept illustration: zone boundaries with grouped properties and one highlighted selection.</desc>
+  <rect width="840" height="156" rx="12" fill="#0B1220"/>
+  <g stroke="#2563EB" stroke-width="1.6" stroke-linejoin="round">
+    <path d="m12 64 54-45 64 13-11 49-62 34z" fill="#142944"/>
+    <path d="m130 32 73-15 42 42-34 47-92-25z" fill="#17345A"/>
+    <path d="m57 115 62-34 92 25-39 39-77-4z" fill="#10233C"/>
+  </g>
+  <g fill="#94A3B8"><circle cx="62" cy="63" r="3"/><circle cx="72" cy="68" r="3"/><circle cx="78" cy="62" r="3"/><circle cx="157" cy="115" r="3"/><circle cx="146" cy="119" r="3"/></g>
+  <circle cx="173" cy="62" r="14" fill="none" stroke="#00D9FF"/><circle cx="173" cy="62" r="4" fill="#00D9FF"/>
+  <path d="M187 62h44l19-19h35" fill="none" stroke="#00D9FF"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="305" y="48" fill="#00D9FF" font-size="17" letter-spacing="2">CASE STUDY  /  BAQ FUSION</text>
+    <text x="303" y="97" fill="#F8FAFC" font-size="39" font-weight="650">From zones to properties</text>
+    <text x="306" y="129" fill="#94A3B8" font-size="18">Geospatial interfaces · Concept illustration</text>
+  </g>
+</svg>

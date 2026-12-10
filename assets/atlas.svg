@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="232" viewBox="0 0 960 232" role="img" aria-labelledby="title desc">
+  <title id="title">Rafael Barragán — Engineering portfolio</title>
+  <desc id="desc">A signal travels from point to point across a midnight-blue topographic survey.</desc>
+  <defs>
+    <linearGradient id="night"><stop stop-color="#0B1220"/><stop offset="1" stop-color="#102340"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#94A3B8" opacity=".12"/></pattern>
+    <path id="ridge" d="M450 246C528 191 532 120 622 123S706 48 761 52 836 18 860-41"/>
+    <path id="route" d="M525 181H600L647 134H700L756 78H829L861 46H938"/>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      .signal { animation: travel 4s ease-in-out 1 both }
+      @keyframes travel { from { stroke-dashoffset: 490 } to { stroke-dashoffset: 0 } }
+    }
+  </style>
+  <rect width="960" height="232" rx="14" fill="url(#night)"/>
+  <rect x="1" y="1" width="958" height="230" rx="14" fill="url(#grid)" stroke="#27384C"/>
+  <g fill="none" stroke="#2563EB" opacity=".55">
+    <use href="#ridge"/><use href="#ridge" x="15"/><use href="#ridge" x="30"/><use href="#ridge" x="45"/><use href="#ridge" x="60"/><use href="#ridge" x="75"/><use href="#ridge" x="90"/><use href="#ridge" x="105"/><use href="#ridge" x="120"/><use href="#ridge" x="135"/>
+  </g>
+  <use href="#route" fill="none" stroke="#395B77" stroke-width="2"/>
+  <use href="#route" class="signal" fill="none" stroke="#00D9FF" stroke-width="2.5" stroke-dasharray="490"/>
+  <g fill="#0D1117" stroke="#00D9FF" stroke-width="2"><circle cx="600" cy="181" r="5"/><circle cx="700" cy="134" r="5"/><circle cx="829" cy="78" r="5"/></g>
+  <g font-family="system-ui, sans-serif">
+    <text x="44" y="60" fill="#00D9FF" font-size="18" letter-spacing="3">ENGINEERING PORTFOLIO</text>
+    <text x="40" y="136" fill="#F8FAFC" font-weight="700" font-size="62">Rafael Barragán</text>
+    <text x="44" y="184" fill="#C4D0DF" font-size="23">Systems Engineering · Colombia</text>
+  </g>
+</svg>

@@ -46,11 +46,11 @@ BAQ Fusion explores prevention planning for floods, landslides and vegetation fi
 ## Public GitHub activity
 
 <!-- activity:start -->
-GitHub contribution window: **2025-12-07 → 2026-12-09**. Refreshed weekly.
+GitHub contribution window: **2025-12-07 → 2026-12-10**. Refreshed weekly.
 
 | Profile contributions | Commit contributions | Pull requests opened |
 | ---: | ---: | ---: |
-| 181 | 166 | 5 |
+| 183 | 168 | 5 |
 
 ![Weekly contribution totals over the last twelve weeks, including the current week.](assets/activity.svg)
 

@@ -1,13 +1,13 @@
 """Refresh the portfolio from GitHub's API. Run from the repository root."""
 
 import json
+import os
 import subprocess
 from collections import Counter
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
 
-LOGIN = "makalisterRb"
 QUERY = """
 query($login: String!, $search: String!) {
   user(login: $login) {
@@ -32,12 +32,12 @@ def api(*args):
     return json.loads(result)
 
 
-def language_mix():
+def language_mix(login, profile_repo):
     sizes = Counter()
-    pages = api(f"users/{LOGIN}/repos?type=owner&per_page=100", "--paginate", "--slurp")
+    pages = api(f"users/{login}/repos?type=owner&per_page=100", "--paginate", "--slurp")
     for page in pages:
         for repo in page:
-            if repo["fork"] or repo["private"] or repo["name"].lower() == LOGIN.lower():
+            if repo["fork"] or repo["private"] or repo["name"].lower() == profile_repo.lower():
                 continue
             sizes.update(api(f"repos/{repo['full_name']}/languages"))
     if not sizes:
@@ -78,8 +78,13 @@ def weekly_chart(weeks):
 
 
 def main():
-    data = api("graphql", "-f", f"query={QUERY}", "-f", f"login={LOGIN}", "-f",
-               f"search=is:public is:pr is:merged author:{LOGIN} sort:updated-desc")["data"]
+    repository = os.environ.get("GITHUB_REPOSITORY") or subprocess.check_output(
+        ["gh", "repo", "view", "--json", "nameWithOwner", "--jq", ".nameWithOwner"],
+        text=True,
+    ).strip()
+    login, profile_repo = repository.split("/")
+    data = api("graphql", "-f", f"query={QUERY}", "-f", f"login={login}", "-f",
+               f"search=is:public is:pr is:merged author:{login} sort:updated-desc")["data"]
     collection = data["user"]["contributionsCollection"]
     calendar = collection["contributionCalendar"]
     weeks = calendar["weeks"]
@@ -95,7 +100,7 @@ def main():
 
 ![Weekly contribution totals over the last twelve weeks, including the current week.](assets/activity.svg)
 
-**Repository languages:** {language_mix()}. Measured by GitHub Linguist in bytes across my public, non-fork repositories, excluding this profile. Collaborative work appears separately above.
+**Repository languages:** {language_mix(login, profile_repo)}. Measured by GitHub Linguist in bytes across my public, non-fork repositories, excluding this profile. Collaborative work appears separately above.
 
 **Recently updated, merged PRs:** {recent}
 """
